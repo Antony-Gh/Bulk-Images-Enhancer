@@ -1,0 +1,9 @@
+[package]
+name = "nie-sys"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Raw C FFI bindings to the Natural Image Enhancer C++20 engine"
+
+[dependencies]
+libc = "0.2"

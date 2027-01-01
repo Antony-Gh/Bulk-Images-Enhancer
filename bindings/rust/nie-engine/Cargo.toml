@@ -1,0 +1,12 @@
+[package]
+name = "nie-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Safe Rust API for the Natural Image Enhancer C++20 processing engine"
+
+[dependencies]
+nie-sys = { path = "../nie-sys" }
+libc = "0.2"
+serde = { workspace = true }
+thiserror = { workspace = true }
