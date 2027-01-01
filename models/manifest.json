@@ -1,0 +1,54 @@
+[
+  {
+    "id": "swinir-classical-sr-x2",
+    "name": "SwinIR Classical SR 2x (Faithful)",
+    "category": "super-resolution",
+    "scale": 2,
+    "license": "Apache-2.0",
+    "fidelity_class": "faithful",
+    "sha256": "UNVERIFIED",
+    "file_name": "swinir_classical_sr_x2.onnx",
+    "source_url": "https://github.com/JingyunLiang/SwinIR",
+    "tile_multiple": 8,
+    "installed": false
+  },
+  {
+    "id": "hat-s-sr-x4",
+    "name": "HAT-S Super-Resolution 4x (Faithful)",
+    "category": "super-resolution",
+    "scale": 4,
+    "license": "Apache-2.0",
+    "fidelity_class": "faithful",
+    "sha256": "UNVERIFIED",
+    "file_name": "hat_s_sr_x4.onnx",
+    "source_url": "https://github.com/XPixelGroup/HAT",
+    "tile_multiple": 16,
+    "installed": false
+  },
+  {
+    "id": "realesrgan-x4plus",
+    "name": "Real-ESRGAN x4plus (Generative Opt-In)",
+    "category": "super-resolution",
+    "scale": 4,
+    "license": "BSD-3-Clause",
+    "fidelity_class": "generative",
+    "sha256": "UNVERIFIED",
+    "file_name": "realesrgan_x4plus.onnx",
+    "source_url": "https://github.com/xinntao/Real-ESRGAN",
+    "tile_multiple": 32,
+    "installed": false
+  },
+  {
+    "id": "dncnn-color-blind",
+    "name": "DnCNN Color Blind Denoiser",
+    "category": "denoising",
+    "scale": 1,
+    "license": "MIT",
+    "fidelity_class": "faithful",
+    "sha256": "UNVERIFIED",
+    "file_name": "dncnn_color_blind.onnx",
+    "source_url": "https://github.com/cszn/DnCNN",
+    "tile_multiple": 8,
+    "installed": false
+  }
+]
