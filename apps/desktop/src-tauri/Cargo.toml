@@ -1,0 +1,25 @@
+[workspace]
+
+[package]
+name = "nie-desktop"
+version = "1.4.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Tauri v2 cross-platform desktop application for Natural Image Enhancer"
+
+[lib]
+name = "nie_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "=2.0.5", features = [] }
+
+[dependencies]
+tauri = { version = "=2.2.5", features = [] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.42", features = ["full"] }
+base64 = "0.22"
+nie-engine = { path = "../../../bindings/rust/nie-engine" }
+nie-storage = { path = "../../../backend/storage" }
+nie-jobs = { path = "../../../backend/jobs" }
