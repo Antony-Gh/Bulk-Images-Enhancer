@@ -1,0 +1,15 @@
+[workspace]
+
+[package]
+name = "nie-wasm"
+version = "1.3.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "WebAssembly local image analysis and enhancement module for Natural Image Enhancer"
+
+[lib]
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = 3
+lto = true
