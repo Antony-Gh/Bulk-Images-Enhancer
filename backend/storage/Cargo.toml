@@ -1,0 +1,13 @@
+[package]
+name = "nie-storage"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Multi-format image decoding/encoding, EXIF/ICC preservation, and safe file storage"
+
+[dependencies]
+nie-engine = { path = "../../bindings/rust/nie-engine" }
+image = { workspace = true }
+kamadak-exif = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
